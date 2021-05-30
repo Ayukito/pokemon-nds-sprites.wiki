@@ -9,7 +9,7 @@ Currently the following types of sprites can be ripped:
 * BW 1 & 2 Static Pokemon Battlers  
 * DPPt & HGSS Pokemon Battlers (Not animated)  
 * Overworld sprites from all Gen 4 & 5 games  
-* Party Icons for all Gen 4 & 5 games (First frame for gen 4, as they are never used)  
+* Party Icons for all Gen 4 & 5 games (First frame for gen 4, as they never used frame 2)  
 * BW 1 & 2 Animated Trainers (Only back sprites are animated in BW 1)  
 * BW 1 & 2 Static Trainers  
 * DPPt & HGSS Trainers (Not animated?)  
