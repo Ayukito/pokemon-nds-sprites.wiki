@@ -13,7 +13,7 @@ Currently the following types of sprites can be ripped:
 * BW 1 & 2 Animated Trainers (Only back sprites are animated in BW 1)  
 * BW 1 & 2 Static Trainers  
 * DPPt & HGSS Trainers (Not animated?)  
-* DPPt & HGSS Footprints (Tested on HGSS, should work on others)  
+* DPPt & HGSS Footprints (Tested on Diamond, should work on others)  
 
 Todo:  
 
