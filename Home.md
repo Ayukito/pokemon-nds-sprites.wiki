@@ -17,6 +17,6 @@ Currently the following types of sprites can be ripped:
 
 Todo:  
 
-* Item icons?  
+* Item icons? (Being looked into)  
 * Move effect sprites?  
 * Misc. UI?
