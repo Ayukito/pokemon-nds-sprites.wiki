@@ -19,5 +19,6 @@ Currently the following types of sprites can be ripped:
 Todo:  
 
 
-* Move effect sprites?  
+* Move effect sprites (Not possible until the community decodes how APS works)  
+In gen 4 & 5, 90% of moves use particles. I can rip the other 10% more or less, but their formats are "broken" to say, and look like s***  
 * Misc. UI?
