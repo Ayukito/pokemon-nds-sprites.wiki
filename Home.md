@@ -14,9 +14,10 @@ Currently the following types of sprites can be ripped:
 * BW 1 & 2 Static Trainers  
 * DPPt & HGSS Trainers (Not animated?)  
 * Gen 4 & 5 Footprints (Tested on Diamond, should work on others)  
+* Item icons (Tested on Platinum, should work on others)  
 
 Todo:  
 
-* Item icons? (Being looked into)  
+
 * Move effect sprites?  
 * Misc. UI?
