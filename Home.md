@@ -15,6 +15,7 @@ Currently the following types of sprites can be ripped:
 * DPPt & HGSS Trainers (DP & HGSS not animated, can't figure out how to rip Pt 3+ frame trainers)  
 * Gen 4 & 5 Footprints (Tested on Diamond, should work on others)  
 * Item icons (Tested on Platinum, should work on others)  
+* Gen 4 Textbox sprites (Dunno where these are in BW/2)  
 
 Todo:  
 
